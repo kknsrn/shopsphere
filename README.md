@@ -4,7 +4,7 @@ A full-stack MERN e-commerce store with cart, checkout, product reviews and an a
 
 ![CI](https://github.com/kknsrn/shopsphere/actions/workflows/ci.yml/badge.svg)
 
-**🔗 Live demo:** _coming soon_  
+**🔗 Live demo:** https://shopsphere-hr8y.onrender.com  
 **📦 Repo:** https://github.com/kknsrn/shopsphere
 
 > Hosted on a free tier — the first request after a while can take ~30–50 s while the server wakes up.
